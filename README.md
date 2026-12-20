@@ -54,8 +54,7 @@ public class JorgeMohsen {
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,postgres,docker,git,idea&theme=dark" alt="Tech stack" />
-  <a href="https://www.pgadmin.org/"><img height="48" src="https://img.shields.io/badge/pgAdmin-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="pgAdmin" /></a>
+  <img src="assets/tech-marquee.svg" alt="Scrolling tech stack" width="800" />
 </p>
 
 <p align="center">
@@ -77,6 +76,12 @@ public class JorgeMohsen {
 
 ---
 
+<p align="center">
+  <img src="assets/learning-ticker.svg" alt="Currently learning ticker" width="800" />
+</p>
+
+---
+
 ## 🎯 Current Goals
 
 ```diff
@@ -91,8 +96,8 @@ public class JorgeMohsen {
 ## 🚀 Featured Project
 
 <p align="center">
-  <a href="https://github.com/iamgeorgetto/CleanOps">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=iamgeorgetto&repo=CleanOps&theme=tokyonight&hide_border=true&title_color=6DB33F&icon_color=ED8B00" alt="CleanOps" />
+  <a href="https://github.com/ebraami/CleanOps">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ebraami&repo=CleanOps&theme=tokyonight&hide_border=true&title_color=6DB33F&icon_color=ED8B00" alt="CleanOps" />
   </a>
 </p>
 
@@ -112,7 +117,7 @@ public class JorgeMohsen {
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=iamgeorgetto&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&title_color=6DB33F&icon_color=ED8B00" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=iamgeorgetto&show_icons=true&theme=tokyonight&hide_border=true&title_color=6DB33F&icon_color=ED8B00" alt="GitHub stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamgeorgetto&layout=compact&theme=tokyonight&hide_border=true&title_color=6DB33F" alt="Top languages" />
 </p>
 
