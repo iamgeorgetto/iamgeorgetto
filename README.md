@@ -95,14 +95,13 @@ public class JorgeMohsen {
 
 ## 🚀 Featured Project
 
-<p align="center">
+<p align="left">
   <a href="https://github.com/ebraami/CleanOps">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=ebraami&repo=CleanOps&theme=tokyonight&hide_border=true&title_color=6DB33F&icon_color=ED8B00" alt="CleanOps" />
   </a>
 </p>
 
-**CleanOps**: _add a one-line description here (what it does and who it's for)._  
-`Java` `Spring` `PostgreSQL` `Docker`
+`Java` `Spring` `PostgreSQL` `Docker` `Flutter` `Python`
 
 ---
 
@@ -125,9 +124,6 @@ public class JorgeMohsen {
   <img src="https://streak-stats.demolab.com?user=iamgeorgetto&theme=tokyonight&hide_border=true&ring=ED8B00&fire=ED8B00&currStreakLabel=6DB33F" alt="Streak stats" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=iamgeorgetto&theme=tokyo-night&hide_border=true&color=6DB33F&line=ED8B00&point=336791" alt="Activity graph" />
-</p>
 
 ---
 
